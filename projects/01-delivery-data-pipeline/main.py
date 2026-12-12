@@ -17,7 +17,7 @@
 
 
 # def check_row(row):
-#     """Return None , if the row is good, otherwise the reason it is bas."""
+#     """Return None , if the row is good, otherwise the reason it is bad."""
 #     required = [
 #         "order_id",
 #         "date",
@@ -31,7 +31,7 @@
 #         if row[column].strip() == "":
 #             return f"missing {column}"
 #     if float(row["distance_km"]) <= 0:
-#         return "distance must be positve"
+#         return "distance must be positive"
 #     pickup = datetime.strptime(row["pickup_time"], "%H:%M")
 #     dropoff = datetime.strptime(row["dropoff_time"], "%H:%M")
 
@@ -70,7 +70,7 @@ BASE = Path(__file__).parent
 
 
 def check_row(row):
-    """Return None , if the row is good, otherwise the reason it is bas."""
+    """Return None , if the row is good, otherwise the reason it is bad."""
     required = [
         "order_id",
         "date",
@@ -84,7 +84,7 @@ def check_row(row):
         if row[column].strip() == "":
             return f"missing {column}"
     if float(row["distance_km"]) <= 0:
-        return "distance must be positve"
+        return "distance must be positive"
     pickup = datetime.strptime(row["pickup_time"], "%H:%M")
     dropoff = datetime.strptime(row["dropoff_time"], "%H:%M")
 
