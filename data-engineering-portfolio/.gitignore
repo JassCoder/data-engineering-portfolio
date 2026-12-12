@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Databases and generated data
+*.db
+*.sqlite
+*.sqlite3
+*.duckdb
+*.parquet
+
+# Secrets: never commit these
+.env
+*.key
+*.pem
+credentials*.json
+
+# Editors and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Docker / Airflow runtime
+logs/
+airflow.db
